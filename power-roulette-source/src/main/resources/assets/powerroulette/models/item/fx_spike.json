@@ -1,0 +1,145 @@
+{
+ "textures": {
+  "glow": "powerroulette:item/fx_spike_glow",
+  "core": "powerroulette:item/fx_spike_core",
+  "particle": "powerroulette:item/fx_spike_glow"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    8.0
+   ],
+   "to": [
+    16,
+    16,
+    8.0
+   ],
+   "shade": false,
+   "faces": {
+    "north": {
+     "uv": [
+      16,
+      0,
+      0,
+      16
+     ],
+     "texture": "#glow",
+     "tintindex": 0
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#glow",
+     "tintindex": 0
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    0,
+    7.96
+   ],
+   "to": [
+    16,
+    16,
+    8.04
+   ],
+   "shade": false,
+   "faces": {
+    "north": {
+     "uv": [
+      16,
+      0,
+      0,
+      16
+     ],
+     "texture": "#core"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#core"
+    }
+   }
+  },
+  {
+   "from": [
+    8.0,
+    0,
+    0
+   ],
+   "to": [
+    8.0,
+    16,
+    16
+   ],
+   "shade": false,
+   "faces": {
+    "east": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#glow",
+     "tintindex": 0
+    },
+    "west": {
+     "uv": [
+      16,
+      0,
+      0,
+      16
+     ],
+     "texture": "#glow",
+     "tintindex": 0
+    }
+   }
+  },
+  {
+   "from": [
+    7.96,
+    0,
+    0
+   ],
+   "to": [
+    8.04,
+    16,
+    16
+   ],
+   "shade": false,
+   "faces": {
+    "east": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#core"
+    },
+    "west": {
+     "uv": [
+      16,
+      0,
+      0,
+      16
+     ],
+     "texture": "#core"
+    }
+   }
+  }
+ ]
+}

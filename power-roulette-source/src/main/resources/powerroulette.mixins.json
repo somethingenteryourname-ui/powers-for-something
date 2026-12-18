@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.powerroulette.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "BlockDisplayInvoker",
+    "DisplayEntityInvoker",
+    "ItemDisplayInvoker"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "client": [
+    "CameraMixin"
+  ]
+}

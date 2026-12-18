@@ -1,0 +1,77 @@
+{
+ "textures": {
+  "glow": "powerroulette:item/fx_fissure_glow",
+  "core": "powerroulette:item/fx_fissure_core",
+  "particle": "powerroulette:item/fx_fissure_glow"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    8.0,
+    0
+   ],
+   "to": [
+    16,
+    8.0,
+    16
+   ],
+   "shade": false,
+   "faces": {
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#glow",
+     "tintindex": 0
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#glow",
+     "tintindex": 0
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    7.96,
+    0
+   ],
+   "to": [
+    16,
+    8.04,
+    16
+   ],
+   "shade": false,
+   "faces": {
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#core"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#core"
+    }
+   }
+  }
+ ]
+}

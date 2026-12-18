@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "powerroulette",
+  "version": "${version}",
+  "name": "Power Roulette",
+  "description": "Type /roulette start and every minute you get a random super power or a curse, from barely noticeable to overpowered. Each swap takes your old one away, with dramatic animations.",
+  "authors": [
+    "Vorinity_"
+  ],
+  "license": "All-Rights-Reserved",
+  "icon": "assets/powerroulette/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.powerroulette.PowerRoulette"
+    ],
+    "client": [
+      "dev.powerroulette.client.PowerRouletteClient"
+    ],
+    "fabric-client-gametest": [
+      "dev.powerroulette.client.test.RouletteGameTest"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "powerroulette.mixins.json"
+  ]
+}
